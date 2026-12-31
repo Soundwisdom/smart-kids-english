@@ -2,6 +2,8 @@
 
 An English learning app for ages 5 to 10: nouns, pronouns, verbs, tenses, synonyms, antonyms, spelling, reading and speaking. It installs on phones, tablets and computers, and works offline after the first visit.
 
+Eight topics (verbs, singular and plural, and all six tenses) also have **More practice**: 24 sentences each, eight at a time, with missed ones brought back.
+
 ## Install
 
 - **Android or computer (Chrome, Edge):** open the app and choose **Install the app** at the bottom of the start page.

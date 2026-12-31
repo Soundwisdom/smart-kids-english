@@ -1,5 +1,5 @@
 // Saves the whole app on the device. Change VERSION whenever a file in app/ changes.
-const VERSION = '1.0.0', PREFIX = 'smart-kids-', CACHE = PREFIX + VERSION;
+const VERSION = '1.1.0', PREFIX = 'smart-kids-', CACHE = PREFIX + VERSION;
 const FILES = ['./', 'index.html', 'pwa.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
